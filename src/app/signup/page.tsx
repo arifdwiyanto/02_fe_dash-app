@@ -28,10 +28,11 @@ const SignUpPage: React.FunctionComponent<ISignUpPageProps> = (props) => {
         setLoading(true);
 
         try {
-            const APP_ID = "D94D6766-200E-402B-8994-0E56330466AF";
-            const REST_KEY = "B39367EE-546C-4402-8EC1-0E1F804BBA07";
+            // const APP_ID = "D94D6766-200E-402B-8994-0E56330466AF";
+            // const REST_KEY = "B39367EE-546C-4402-8EC1-0E1F804BBA07";
 
-            const url = `https://api.backendless.com/${APP_ID}/${REST_KEY}/data/accounts`;
+            // const url = `https://api.backendless.com/${APP_ID}/${REST_KEY}/data/accounts`;
+            const url = `https://risibleproduce-us.backendless.app/api/data/accounts`;
 
             const payload = { email, password };
 
